@@ -3,6 +3,7 @@ import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import {
   Activity,
   Bell,
+  BookOpen,
   Bot,
   ChevronLeft,
   ChevronRight,
@@ -36,6 +37,7 @@ const NAV_ITEMS = [
   { to: '/reports', label: 'Reports', icon: FileText },
   { to: '/alerts', label: 'Alerts', icon: Bell },
   { to: '/history', label: 'Scan History', icon: History },
+  { to: '/user-guide', label: 'User Guide', icon: BookOpen },
   { to: '/settings', label: 'Settings', icon: Settings },
 ];
 

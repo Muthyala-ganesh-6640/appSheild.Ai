@@ -145,6 +145,11 @@ export const RegisterPage: React.FC = () => {
               Sign in
             </Link>
           </p>
+          <p className="mt-2.5 text-center text-xs">
+            <Link to="/user-guide" className="font-medium text-cyan-400 hover:text-cyan-300">
+              Need help getting started? Open User Guide &rarr;
+            </Link>
+          </p>
         </div>
       </div>
     </div>
