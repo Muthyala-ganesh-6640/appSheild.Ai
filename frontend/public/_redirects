@@ -1,0 +1,3 @@
+# Exclude /.well-known/ from SPA fallback rewrites on Netlify
+/.well-known/*  /.well-known/:splat  200
+/*              /index.html           200
